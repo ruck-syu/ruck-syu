@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="302" viewBox="0 0 800 302">
+  <rect width="800" height="302" fill="#101a23" />
+  <text x="34" y="45" fill="#f2f2e9" font-size="26" font-family="Georgia,serif">Commits by repository language</text>
+  <text x="766" y="43" fill="#b6c8d2" font-size="15" font-family="Arial,sans-serif" text-anchor="end">Dec 14, 2025 – Dec 16, 2026</text>
+  <path d="M34.00 77H250.84" stroke="#6592b1" stroke-width="16" />
+  <circle cx="39" cy="116" r="5" fill="#6592b1" />
+  <text x="50" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Python</text>
+  <text x="50" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">273</text>
+  <path d="M252.84 77H453.79" stroke="#8dbab7" stroke-width="16" />
+  <circle cx="164" cy="116" r="5" fill="#8dbab7" />
+  <text x="175" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Rust</text>
+  <text x="175" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">253</text>
+  <path d="M455.79 77H566.20" stroke="#c0d9d1" stroke-width="16" />
+  <circle cx="289" cy="116" r="5" fill="#c0d9d1" />
+  <text x="300" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Dart</text>
+  <text x="300" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">139</text>
+  <path d="M568.20 77H677.01" stroke="#ef896c" stroke-width="16" />
+  <circle cx="414" cy="116" r="5" fill="#ef896c" />
+  <text x="425" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">TypeScript</text>
+  <text x="425" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">137</text>
+  <path d="M679.01 77H694.90" stroke="#e3bc79" stroke-width="16" />
+  <circle cx="539" cy="116" r="5" fill="#e3bc79" />
+  <text x="550" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Java</text>
+  <text x="550" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">20</text>
+  <path d="M696.90 77H766.00" stroke="#738194" stroke-width="16" />
+  <circle cx="664" cy="116" r="5" fill="#738194" />
+  <text x="675" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Other</text>
+  <text x="675" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">87</text>
+  <text x="34" y="182" fill="#b6c8d2" font-size="15" font-family="Arial,sans-serif">37 repositories created during this period</text>
+  <path d="M34 201H766" stroke="#344550" />
+  <text x="34" y="248" fill="#f2f2e9" font-size="32" font-family="Georgia,serif">90.06%</text>
+  <text x="34" y="274" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">154 of 171 pull requests merged</text>
+  <text x="405" y="248" fill="#f2f2e9" font-size="32" font-family="Georgia,serif">2</text>
+  <text x="405" y="274" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">Stars received</text>
+  <text x="612" y="248" fill="#f2f2e9" font-size="32" font-family="Georgia,serif">0</text>
+  <text x="612" y="274" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">Forks received</text>
+</svg>
