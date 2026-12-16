@@ -24,19 +24,7 @@
 ## GitHub, lately
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruck-syu/ruck-syu/output/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruck-syu/ruck-syu/output/profile-green-animate.svg" />
-    <img width="100%" alt="3D isometric calendar of my GitHub contributions over the last year" src="https://raw.githubusercontent.com/ruck-syu/ruck-syu/output/profile-night-view.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ruck-syu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&hide=stars%2Cissues&show=prs_merged%2Cprs_merged_percentage" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ruck-syu&show_icons=true&theme=vue&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&hide=stars%2Cissues&show=prs_merged%2Cprs_merged_percentage" />
-    <img width="480" alt="GitHub stats: commits, pull requests, and merged PR percentage" src="https://github-readme-stats.vercel.app/api?username=ruck-syu&show_icons=true&theme=vue&count_private=true&include_all_commits=true&hide_rank=true&card_width=495&hide=stars%2Cissues&show=prs_merged%2Cprs_merged_percentage" />
-  </picture>
+  <img width="100%" alt="Commits by repository language, repositories created, pull requests merged, stars and forks received" src="https://raw.githubusercontent.com/ruck-syu/ruck-syu/output/profile-summary.svg" />
 </p>
 
 <p align="center">
