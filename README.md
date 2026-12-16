@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Wish — software engineer, professional side-projecter." src="assets/header.svg" />
+  <img width="100%" alt="Wish — professional side-projecter." src="assets/header.svg" />
 </p>
 
 ## Works
