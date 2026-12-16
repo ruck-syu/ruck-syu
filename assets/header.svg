@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="192" viewBox="0 0 800 192" role="img" aria-label="Wish. Software engineer, professional side-projecter">
+  <rect width="800" height="192" fill="#F3F2EC"/>
+  <circle cx="634" cy="70" r="33" fill="#db6950"/>
+  <path fill="#b3c2c1" d="M429 137L483 124L509 117L523 118L551 106L569 105L597 96L615 98L660 86L683 90L749 61L800 58V192H429Z"/>
+  <path fill="#67858e" d="M494 137L532 131L578 117L595 118L625 106L639 105L669 99L691 100L738 83L761 80L800 66V192H494Z"/>
+  <path fill="#334c5c" d="M573 137L630 129L663 118L699 116L725 106L748 103L800 86V192H573Z"/>
+  <path fill="#f3f2ec" d="M419 137H800V192H419Z"/>
+  <path stroke="#67858e" stroke-width="1.4" d="M441 144H573M589 144H800M540 151H644M691 151H779M626 158H728M659 165H701M605 172H635"/>
+  <path stroke="#334c5c" stroke-width="1.6" fill="none" d="M502 75q6 -1 10 4q2 -7 8 -9M535 60q4 -1 7 2q1 -4 5 -6"/>
+  <text x="36" y="95" fill="#252f3c" font-family="Georgia, serif" font-size="54" font-weight="400" letter-spacing="-2">Wish.</text>
+  <text x="39" y="130" fill="#252f3c" font-family="Arial, sans-serif" font-size="17">Software engineer, professional side-projecter</text>
+</svg>
