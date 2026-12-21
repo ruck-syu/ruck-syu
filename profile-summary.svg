@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="302" viewBox="0 0 800 302">
   <rect width="800" height="302" fill="#101a23" />
   <text x="34" y="45" fill="#f2f2e9" font-size="26" font-family="Georgia,serif">Commits by repository language</text>
-  <text x="766" y="43" fill="#b6c8d2" font-size="15" font-family="Arial,sans-serif" text-anchor="end">Dec 21, 2025 – Dec 20, 2026</text>
+  <text x="766" y="43" fill="#b6c8d2" font-size="15" font-family="Arial,sans-serif" text-anchor="end">Dec 21, 2025 – Dec 21, 2026</text>
   <path d="M34.00 77H249.89" stroke="#6592b1" stroke-width="16" />
   <circle cx="39" cy="116" r="5" fill="#6592b1" />
   <text x="50" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Python</text>
