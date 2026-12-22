@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="302" viewBox="0 0 800 302">
   <rect width="800" height="302" fill="#101a23" />
   <text x="34" y="45" fill="#f2f2e9" font-size="26" font-family="Georgia,serif">Commits by repository language</text>
-  <text x="766" y="43" fill="#b6c8d2" font-size="15" font-family="Arial,sans-serif" text-anchor="end">Dec 21, 2025 – Dec 21, 2026</text>
-  <path d="M34.00 77H249.89" stroke="#6592b1" stroke-width="16" />
+  <text x="766" y="43" fill="#b6c8d2" font-size="15" font-family="Arial,sans-serif" text-anchor="end">Dec 21, 2025 – Dec 22, 2026</text>
+  <path d="M34.00 77H249.65" stroke="#6592b1" stroke-width="16" />
   <circle cx="39" cy="116" r="5" fill="#6592b1" />
   <text x="50" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Python</text>
   <text x="50" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">273</text>
-  <path d="M251.89 77H453.54" stroke="#8dbab7" stroke-width="16" />
+  <path d="M251.65 77H453.09" stroke="#8dbab7" stroke-width="16" />
   <circle cx="164" cy="116" r="5" fill="#8dbab7" />
   <text x="175" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Rust</text>
   <text x="175" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">255</text>
-  <path d="M455.54 77H566.25" stroke="#c0d9d1" stroke-width="16" />
+  <path d="M455.09 77H566.47" stroke="#c0d9d1" stroke-width="16" />
   <circle cx="289" cy="116" r="5" fill="#c0d9d1" />
   <text x="300" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Dart</text>
-  <text x="300" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">140</text>
-  <path d="M568.25 77H676.59" stroke="#ef896c" stroke-width="16" />
+  <text x="300" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">141</text>
+  <path d="M568.47 77H676.69" stroke="#ef896c" stroke-width="16" />
   <circle cx="414" cy="116" r="5" fill="#ef896c" />
   <text x="425" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">TypeScript</text>
   <text x="425" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">137</text>
-  <path d="M678.59 77H694.41" stroke="#e3bc79" stroke-width="16" />
+  <path d="M678.69 77H694.49" stroke="#e3bc79" stroke-width="16" />
   <circle cx="539" cy="116" r="5" fill="#e3bc79" />
   <text x="550" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Java</text>
   <text x="550" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">20</text>
-  <path d="M696.41 77H766.00" stroke="#738194" stroke-width="16" />
+  <path d="M696.49 77H766.00" stroke="#738194" stroke-width="16" />
   <circle cx="664" cy="116" r="5" fill="#738194" />
   <text x="675" y="121" fill="#f2f2e9" font-size="16" font-family="Arial,sans-serif">Other</text>
   <text x="675" y="144" fill="#b6c8d2" font-size="16" font-family="Arial,sans-serif">88</text>
