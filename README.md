@@ -13,9 +13,6 @@
 **[Blast Radius](https://github.com/ruck-syu/blast-radius)** — Supply-chain vulnerability triage over a graph: find every affected service, rank it by exposure, and act only on a verified path.
 <br><sub>Python · FalkorDB · MCP · LLM agents</sub>
 
-**[NAWI Testing](https://github.com/ruck-syu/nawi-testing)** — Digital OIML R76 test reports for weighing instruments. Every verdict is computed from the readings, never typed.
-<br><sub>React 19 · Node.js · PostgreSQL · Supabase</sub>
-
 **[Anigen](https://github.com/ruck-syu/Anigen)** — A minimalist, ad-free anime client for Android, macOS and Windows built with Flutter and an MPV-based player.
 <br><sub>Flutter · Dart · Android</sub>
 
